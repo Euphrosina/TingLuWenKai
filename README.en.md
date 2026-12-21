@@ -4,6 +4,9 @@
 
 [![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.en.md#technical-specification) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.en.md#the-two-files)
 
+![Headline banner: warm paper, the family name on the left and 「鱼翻藻鉴，鹭点烟汀」 written vertically on the right, with a cinnabar seal](./assets/汀鹭文楷-题词头图.png)
+
+
 A handwritten Chinese Kai typeface drawn by 穗穗念. Its name comes from Su Shi's line 「鱼翻藻鉴，鹭点烟汀」 — clear water like a mirror, fish leaping, egrets dotting the misty sandbank. The letterforms try to be just as light.
 
 Following GitHub's own guidance on READMEs, this page first says what the project is, why it is useful, how to start, where to get help and who maintains it.
@@ -17,6 +20,37 @@ Two static TrueType fonts, family `TingLuWenKai`, version 1.000, licensed under 
 ## Why it is useful
 
 CJK Unified Ideographs, Extension A, kana, bopomofo, Latin and punctuation share one set of metrics: UPM 1000, full-width advance 1000. The GSUB table carries `vert` and `vrt2` with 31 vertical-punctuation substitutions, so both horizontal and vertical setting hold up.
+
+## The verse behind the name
+
+> **鱼翻藻鉴，鹭点烟汀。**
+>
+> — Su Shi, 《行香子·过七里濑》 ("To the Tune of Xingxiangzi · Passing Qililai")
+
+Clear water like a mirror, fish leaping; egrets dotting the misty sandbank. The name TingLuWenKai grows almost directly out of this line: 「鹭」 (egret) and 「汀」 (sandbank). The clean image and generous white space match the open, unhurried air of a Kai typeface. Eight characters are just enough for a repository motto or a specimen-page headline.
+
+Paired with a short gloss, it stands on its own at the top of a README:
+
+```text
+汀鹭文楷 TingLuWenKai
+
+鱼翻藻鉴，鹭点烟汀。
+
+Of egrets on a sandbank: open strokes, a gentle temperament.
+```
+
+![Verse collection: five classical lines set vertically in TingLuWenKai, from Su Shi, Zhang Kejiu, Wu Wenying, Li Xun and Gu Kuang, with sources and notes below](./specimens/汀鹭文楷-诗句集.png)
+
+### Four more lines
+
+| Line | Source | Mood and use |
+| :--- | :--- | :--- |
+| 黄鹤矶头，白鹭汀洲，烟水共悠悠。 | Zhang Kejiu, 《寨儿令》 | More distant, a wide river-and-sky feeling; good as a longer introduction |
+| 数树梨花，晚风吹堕半汀鹭。 | Wu Wenying, 《齐天乐》 | Pear blossom falling like egrets on a sandbank — the most pictorial, well suited to vertical previews |
+| 下长汀，临深渡，惊起一行沙鹭。 | Li Xun, 《渔歌子》 | Full of motion, a line of egrets startled into flight; good for animated captions |
+| 靃靡汀草碧，淋森鹭毛白。 | Gu Kuang, 《白鹭汀》 | The poem itself is titled "Egret Sandbank"; green grass against white feathers gives the strongest colour, though 靃靡 and 淋森 are rare characters |
+
+Every character in the five lines, and in the full 《行香子·过七里濑》, lies within the font's 29,093 codepoints. No substitute glyphs and no second typeface were used; the vertical punctuation follows the font's own `vert` substitutions.
 
 ## Get the files
 
@@ -115,6 +149,7 @@ Three sheets follow the [specimen specification](./specimens/样张说明.md), l
 | [Main specimen](./specimens/汀鹭文楷-书卷竖排风样张.png) | Five blocks, full poem set vertically, 10–72 size ladder, real-outline close-up |
 | [4:5 portrait preview](./specimens/汀鹭文楷-竖版预览.png) | Social sharing; both weights set 「一蓑烟雨任平生」 |
 | [Reverse check](./specimens/汀鹭文楷-反向检验.png) | Light-on-dark at 10 and 12 logical pixels |
+| [Verse collection](./specimens/汀鹭文楷-诗句集.png) | Five about egrets and sandbanks, set vertically with sources and notes |
 
 Every glyph in the sheets is drawn by this font; no second typeface was mixed in. All four edges were checked pixel by pixel at a 9% safe margin with zero ink; the character-set overview lists only codepoints the font really has, with zero skipped glyphs. The vertical columns use the font's own `vert` mapping for 31 punctuation marks.
 
@@ -145,6 +180,8 @@ All links are relative, so they keep working after a clone.
 - [`OFL.txt`](./OFL.txt) — full SIL OFL 1.1 text and copyright header
 - [`字段说明.txt`](./字段说明.txt) — the author's metadata and self-check notes
 - [`specimens/`](./specimens/) — three sheets, notes, self-check ledger and reproducible script
+- [`assets/汀鹭文楷-题词头图.png`](./assets/汀鹭文楷-题词头图.png) — 2:1 headline banner for the first screen
+- [`specimens/汀鹭文楷-诗句集.png`](./specimens/汀鹭文楷-诗句集.png) — five classical lines set vertically
 - [`assets/sponsor-wechat.png`](./assets/sponsor-wechat.png) — the author's WeChat Pay image
 - [`SHA256SUMS.txt`](./SHA256SUMS.txt) — measured hashes for every file
 - [`README.md`](./README.md) — Chinese version

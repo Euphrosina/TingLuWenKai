@@ -2,6 +2,9 @@
 
 [![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.md#技术规格) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.md#两枚字体的分工) [![UPM 1000](https://img.shields.io/badge/UPM-1000-6b6b6b?style=flat-square)](./README.md#技术规格) [![GitHub stars](https://img.shields.io/github/stars/Euphrosina/TingLuWenKai?style=flat-square)](https://github.com/Euphrosina/TingLuWenKai/stargazers)
 
+![题词头图：宣纸底，左侧「汀鹭文楷」与「鱼翻藻鉴，鹭点烟汀」，右侧竖排八字题词，朱砂落款印](./assets/汀鹭文楷-题词头图.png)
+
+
 一句话说完：一支虚拟的笔，写下一枚手写楷体；名字借自苏轼「鱼翻藻鉴，鹭点烟汀」，水清如镜，鹭点烟汀，字也该这么轻。
 
 English version · [中文版](./README.md)
@@ -27,8 +30,40 @@ English version · [中文版](./README.md)
 | [书卷竖排风主样张](./specimens/汀鹭文楷-书卷竖排风样张.png) | 五区块齐全，苏轼全词竖排，10 到 72 的字号阶梯与真实轮廓特写 |
 | [竖版 4:5 预览](./specimens/汀鹭文楷-竖版预览.png) | 社交分享用，两档字重各排一行「一蓑烟雨任平生」 |
 | [反向检验图](./specimens/汀鹭文楷-反向检验.png) | 深底浅字，专看 10 与 12 两档反白 |
+| [汀鹭诗句集](./specimens/汀鹭文楷-诗句集.png) | 五条汀鹭诗句竖排成一页，出处与气质逐条标注 |
 
 图里的每一个字都是这枚字体自己写的，没有混第二副字来撑场面。三张图四边 9% 安全区逐像素数过，墨迹全为 0；字符集总览只列字体真有的字，缺字跳过 0 个。
+
+## 题词 · 汀洲白鹭
+
+> **鱼翻藻鉴，鹭点烟汀。**
+>
+> —— 苏轼《行香子·过七里濑》
+
+汀鹭文楷的名字几乎就是从这一句里长出来的：水清如镜，游鱼跃出；沙洲之上，白鹭点点。画面干净、留白足，正好对应楷体舒展清爽的气质。只有八个字，做仓库标语、字体预览页标题都刚刚好。
+
+写进 README 抬头时，题词配一句释义，气质就立住了：
+
+```text
+汀鹭文楷
+
+鱼翻藻鉴，鹭点烟汀。
+
+取意汀洲白鹭，笔画舒展，气质温润。
+```
+
+![汀鹭诗句集：五条汀鹭诗句以汀鹭文楷竖排，右边起依次为苏轼、张可久、吴文英、李珣、顾况，左下横排出处与气质说明](./specimens/汀鹭文楷-诗句集.png)
+
+### 其他可选的
+
+| 诗句 | 出处 | 气质与用场 |
+| :--- | :--- | :--- |
+| 黄鹤矶头，白鹭汀洲，烟水共悠悠。 | 张可久《寨儿令》 | 更悠远，有江天辽阔感，适合做长一点的简介引子 |
+| 数树梨花，晚风吹堕半汀鹭。 | 吴文英《齐天乐》 | 梨花如白鹭落满沙汀，比喻极巧，画面最唯美，适合做文创与竖排预览 |
+| 下长汀，临深渡，惊起一行沙鹭。 | 李珣《渔歌子》 | 有动势，一行白鹭惊起，适合做动态演示配文 |
+| 靃靡汀草碧，淋森鹭毛白。 | 顾况《白鹭汀》 | 全诗就叫《白鹭汀》，汀与鹭一句对足，青草配白羽，色彩感最强；缺点是字有点生僻（靃靡、淋森） |
+
+五条里的每一个字，连同《行香子·过七里濑》全词，都在这枚字体的 29,093 个码位之内，没有替代稿，也没有借第二副字来凑。诗句集的竖排标点走的是字体自带 `vert` 映射后的字形，不是把横排逗号硬转过去。
 
 ## 把它抱回家
 
@@ -166,6 +201,8 @@ Linux：放进 `~/.local/share/fonts/`，再跑一次 `fc-cache -fv`。
 - [`OFL.txt`](./OFL.txt) —— SIL OFL 1.1 全文与版权头
 - [`字段说明.txt`](./字段说明.txt) —— 作者写的元数据与自查记录
 - [`specimens/`](./specimens/) —— 三张古风样张、说明、自检台账与可复现脚本
+- [`assets/汀鹭文楷-题词头图.png`](./assets/汀鹭文楷-题词头图.png) —— 2:1 题词头图，首页第一屏
+- [`specimens/汀鹭文楷-诗句集.png`](./specimens/汀鹭文楷-诗句集.png) —— 五条汀鹭诗句竖排成页
 - [`assets/sponsor-wechat.png`](./assets/sponsor-wechat.png) —— 作者的微信支付赞助图
 - [`SHA256SUMS.txt`](./SHA256SUMS.txt) —— 全仓文件的实测哈希
 - [`README.en.md`](./README.en.md) —— English version
