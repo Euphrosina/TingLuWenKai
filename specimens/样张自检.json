@@ -1,0 +1,45 @@
+{
+  "style": "书卷竖排风（主）+ 纸样风颗粒（辅）",
+  "fonts": [
+    "TingLuWenKai-Regular.ttf",
+    "TingLuWenKai-Light.ttf"
+  ],
+  "scale": 2,
+  "logical_width": 900,
+  "safety_margin": 81.0,
+  "vertical_columns": 8,
+  "vertical_chars_per_column": 16,
+  "vert_char_replacements": 31,
+  "blocks": [
+    "头部",
+    "字符集总览",
+    "字号阶梯(阶梯递进)",
+    "竖排栏",
+    "细节特写"
+  ],
+  "addons": [
+    "反白块(10/12)",
+    "页脚台账"
+  ],
+  "missing_chars_warnings": [],
+  "safe_edges": {
+    "汀鹭文楷-书卷竖排风样张.png": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "汀鹭文楷-反向检验.png": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "汀鹭文楷-竖版预览.png": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+汀鹭文楷 TingLuWenKai — 版权与许可字段说明
+========================================
+制作 / 著作权人：穗穗念（QQ：3633190269）
+字体名称：汀鹭文楷 / TingLuWenKai
+字重：Light（轻）、Regular（常）
+授权：SIL Open Font License 1.1（全文见 OFL.txt）
+
+一、已写入两个 TTF 的 name 表字段（英文 langID=1033 / 中文 langID=2052 各一份）
+  ID 0  Copyright          版权声明 + 保留字名声明
+  ID 7  Trademark          字体名称标识
+  ID 8  Manufacturer       穗穗念
+  ID 9  Designer           穗穗念
+  ID 10 Description        名称出处与创作意象（苏轼《行香子·过七里濑》）
+  ID 11 Vendor URL         QQ: 3633190269
+  ID 12 Designer URL       QQ: 3633190269
+  ID 13 License Description  SIL OFL 1.1 完整文本
+  ID 14 License Info URL   https://openfontlicense.org/
+  ID 3  Unique ID          已补入作者名
+  ID 1/2/4/5/6/16/17      保留原有家族名、样式名、版本，未改动
+  OS/2 fsType = 0          不设嵌入限制（OFL 要求）
+
+二、版权头（OFL.txt 首行）
+Copyright (c) 2026, 穗穗念 (QQ: 3633190269), with Reserved Font Name '汀鹭文楷', 'TingLuWenKai'.
+
+三、两点必须留意
+1. 已声明 Reserved Font Name（保留字名）。他人修改/再分发本字体时，
+   不得继续使用「汀鹭文楷」「TingLuWenKai」作为名称。若你不希望保留字名，
+   把版权头与 ID 0 里的 "with Reserved Font Name ..." 整段删掉即可。
+2. 如果汀鹭文楷是在第三方开源字库（尤其 OFL 授权的字库，如霞鹜文楷、
+   Noto / 思源、更纱黑体等）基础上增修而来，按 OFL 还必须保留上游的
+   版权行，并遵守上游自己的保留字名；此时不能只写自己的版权声明。
+   本文件未改动原有字形与 head 创建时间，仅新增元数据字段。
+
+四、字段自查
+  Light: 25.74 MB, MD5 c64f7e7f3c6376397249039777048097, 字段校验 通过, fsType=0, cmap=29093
+  Regular: 26.48 MB, MD5 0d4551cc3a5ae6109b35a19d920b2041, 字段校验 通过, fsType=0, cmap=29093
+
+五、后续如需改字段
+  用 fontTools：font['name'].setName(值, nameID, 3, 1, 1033或2052) 后 save。
+  改完建议重新跑一次 TTFont 回读 + 渲染测试。
+
+—— 本次仅补充元数据，未修改任何字形轮廓。
