@@ -2,7 +2,7 @@
 
 [中文版](./README.md) · English version
 
-[![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.en.md#technical-specification) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.en.md#the-two-files)
+[![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.en.md#technical-specification) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![Hangul 11,623](https://img.shields.io/badge/Hangul-11%2C623-2f6f4f?style=flat-square)](./HANGUL-BRANCH.md) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.en.md#the-two-files)
 
 ![Headline banner: warm paper, the family name on the left and 「鱼翻藻鉴，鹭点烟汀」 written vertically on the right, with a cinnabar seal](./assets/汀鹭文楷-题词头图.png)
 
@@ -69,6 +69,18 @@ Install as usual: double-click on macOS (Font Book or `~/Library/Fonts/`), right
 
 > [!NOTE]
 > Both files are ordinary TrueType fonts at roughly 26 MB each, well under GitHub's 100 MB per-file limit, so Git LFS is not used. `.gitattributes` only marks fonts and images as binary.
+
+## Hangul extension
+
+Two more fonts, `TingLuWenKai-Hangul-Regular.ttf` and `TingLuWenKai-Hangul-Light.ttf`, bring 한글 into the same line as the Chinese: 11,172 precomposed syllables U+AC00–D7A3 plus 451 Jamo and extensions, 11,623 codepoints in all, every one at full-width advance 1000.
+
+The Hangul outlines are geometrically rounded — flat stroke ends replaced by semicircular caps and hard corners softened — so their terminals match the Kai-style Chinese; counters, component positions and skeletons are kept. The original two TTFs are untouched.
+
+![Hangul specimen](./specimens/specimen-hangul-main.png)
+
+![Jamo and syllables](./specimens/specimen-hangul-jamo.png)
+
+The Hangul skeleton is shared by both weights, and no Jamo composition GSUB is included; precomposed syllables do the work. See [HANGUL-BRANCH.md](./HANGUL-BRANCH.md) for the numbers and [HANGUL-NOTICES.md](./HANGUL-NOTICES.md) for sources.
 
 ## First use
 

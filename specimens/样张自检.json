@@ -1,63 +1,43 @@
 {
   "fonts": [
-    "TingLuZhenKai-Mono-NF-Lig-Regular.ttf",
-    "TingLuZhenKai-Mono-NF-Regular.ttf"
+    "TingLuWenKai-Hangul-Regular.ttf",
+    "TingLuWenKai-Hangul-Light.ttf"
   ],
-  "ambiguous": "ilL10Oo",
-  "verse": "鱼翻藻鉴，鹭点烟汀",
-  "nf_sample": [
-    "U+E0A0",
-    "U+E0B0",
-    "U+E5FF",
-    "U+E725",
-    "U+F002",
-    "U+F005",
-    "U+F00C",
-    "U+F013",
-    "U+F015",
-    "U+F017",
-    "U+F07B",
-    "U+F0C9",
-    "U+F0E7",
-    "U+F120",
-    "U+F121",
-    "U+F126"
-  ],
-  "missing_chars": "",
-  "cell": 500,
-  "wide": 1000,
-  "sizes": {
-    "specimen-editor.png": [
+  "images": {
+    "specimen-hangul-main.png": [
       2000,
-      2300
+      5520
     ],
-    "specimen-ilL10Oo.png": [
+    "specimen-hangul-jamo.png": [
       2000,
-      2500
+      4100
     ],
-    "specimen-ligatures.png": [
+    "specimen-hangul-compare.png": [
       2000,
-      2000
+      3300
     ]
   },
   "safe_edges": {
-    "specimen-editor.png": [
+    "specimen-hangul-main.png": [
       0,
       0,
       0,
       0
     ],
-    "specimen-ilL10Oo.png": [
+    "specimen-hangul-jamo.png": [
       0,
       0,
       0,
       0
     ],
-    "specimen-ligatures.png": [
+    "specimen-hangul-compare.png": [
       0,
       0,
       0,
       0
     ]
-  }
+  },
+  "missing_chars": "",
+  "hangul_codepoints": 11623,
+  "total_codepoints": 40716
 }
