@@ -1,0 +1,46 @@
+[
+  {
+    "file": "TingLuWenKai-Revised-Hangul-Light.ttf",
+    "base": "TingLuWenKai-Light.ttf",
+    "hangul_source": "LXGWWenKaiKR-Light.ttf",
+    "style": "Light",
+    "family": "TingLuWenKai Revised Hangul",
+    "cn_family": "汀鹭文楷 · 修复韩文版",
+    "version": "2.000",
+    "advance": 955,
+    "shift_syllable": [
+      17,
+      22
+    ],
+    "shift_jamo": [
+      -5,
+      33
+    ],
+    "new_codepoints": 11266,
+    "new_glyphs": 11266,
+    "total_codepoints": 40329,
+    "total_glyphs": 40330
+  },
+  {
+    "file": "TingLuWenKai-Revised-Hangul-Regular.ttf",
+    "base": "TingLuWenKai-Regular.ttf",
+    "hangul_source": "LXGWWenKaiKR-Regular.ttf",
+    "style": "Regular",
+    "family": "TingLuWenKai Revised Hangul",
+    "cn_family": "汀鹭文楷 · 修复韩文版",
+    "version": "2.000",
+    "advance": 955,
+    "shift_syllable": [
+      17,
+      22
+    ],
+    "shift_jamo": [
+      -5,
+      33
+    ],
+    "new_codepoints": 11266,
+    "new_glyphs": 11266,
+    "total_codepoints": 40329,
+    "total_glyphs": 40330
+  }
+]

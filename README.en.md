@@ -2,7 +2,7 @@
 
 [中文版](./README.md) · English version
 
-[![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.en.md#technical-specification) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![Hangul 11,266](https://img.shields.io/badge/Hangul-11%2C266-2f6f4f?style=flat-square)](./HANGUL-BRANCH.md) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.en.md#the-two-files)
+[![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.en.md#technical-specification) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.en.md#character-coverage) [![Hangul 11,266](https://img.shields.io/badge/Hangul-11%2C266-2f6f4f?style=flat-square)](./HANGUL-BRANCH.md) [![revised 2.000](https://img.shields.io/badge/revised-2.000-2f6f4f?style=flat-square)](./REVISED.md) [![40,329 codepoints](https://img.shields.io/badge/Hangul%20ed.-40%2C329-3b6ea5?style=flat-square)](./REVISED-HANGUL.md) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.en.md#the-two-files)
 
 ![Headline banner: warm paper, the family name on the left and 「鱼翻藻鉴，鹭点烟汀」 written vertically on the right, with a cinnabar seal](./assets/汀鹭文楷-题词头图.png)
 
@@ -81,6 +81,18 @@ The Hangul outlines come from LXGW WenKai KR, the Korean edition of the Klee One
 ![Jamo and syllables](./specimens/specimen-hangul-jamo.png)
 
 The upstream Hangul is an even-stroke hard-pen hand, so the Kai-style pressure modulation of the Chinese is not reproduced in Korean; no Jamo composition GSUB is included, precomposed syllables do the work. See [HANGUL-BRANCH.md](./HANGUL-BRANCH.md) for the numbers and [HANGUL-NOTICES.md](./HANGUL-NOTICES.md) for sources.
+
+## Revised edition and revised Hangul
+
+Two revised fonts, `TingLuWenKai-Revised-Regular.ttf` and `TingLuWenKai-Revised-Light.ttf` (each with WOFF2), carry internal version 2.000. Metadata, weight classes, cmap channels, vertical metrics and GPOS kerning were completed, and invalid hinting programs stripped. The face is tightened in the centre, horizontals slope ~2.2°, a slight ~1° shear is applied, and the face narrows (full-width advance 1000 → 955). The original two TTFs are untouched.
+
+![Before / after · posture and face](./specimens/specimen-revised-compare.png)
+
+On top of that, `TingLuWenKai-Revised-Hangul-Regular.ttf` and `-Light.ttf` add 11,266 Hangul codepoints (11,172 precomposed syllables plus 94 compatibility Jamo). The outlines come from LXGW WenKai KR, receive the same geometric transform as the revised Chinese, and land on the Chinese face centre (498, 379), all at advance 955. Both grow from 29,063 to 40,329 codepoints; 38 checks pass.
+
+![Before / after · 한글 arrives](./specimens/specimen-hangul-before-after.png)
+
+See [REVISED.md](./REVISED.md) and [REVISED-HANGUL.md](./REVISED-HANGUL.md) for details; source and license notes accompany [`OFL-REVISED.txt`](./OFL-REVISED.txt).
 
 ## First use
 

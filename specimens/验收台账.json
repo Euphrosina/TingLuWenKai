@@ -1,41 +1,43 @@
 {
-  "version": "1.2.1",
+  "version": "1.3.0",
   "fonts": {
     "Regular": {
-      "codepoints": 40359,
-      "glyphs": 40329,
+      "codepoints": 40329,
+      "glyphs": 40330,
       "new_hangul_codepoints": 11266,
+      "advance": 955,
       "syllable_center": [
-        499.1,
+        498.0,
         379.4
       ],
       "hangul_bbox": [
-        46,
-        -101.0,
-        974,
-        849.0
+        64.875,
+        -116.64204545454545,
+        950.1111111111111,
+        864.5454545454545
       ],
-      "family": "TingLuWenKai Hangul",
-      "version": "Version 1.201",
-      "copyright": "Copyright (c) 2026, 穗穗念 (QQ: 3633190269). Hangul portions: Copyright 2025-2026 LXGW (https://github.com/lxgw/LxgwWenkaiKR); Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee). SIL Open Font License 1.1; re-centred only."
+      "family": "TingLuWenKai Revised Hangul",
+      "version": "Version 2.000",
+      "copyright": "Copyright 2026 TingLuWenKai Project. Hangul portions: Copyright 2025-2026 LXGW (https://github.com/lxgw/LxgwWenkaiKR); Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee). SIL Open Font License 1.1; transformed and re-centred. See name ID 13 for the license and name ID 14 for the license URL."
     },
     "Light": {
-      "codepoints": 40359,
-      "glyphs": 40329,
+      "codepoints": 40329,
+      "glyphs": 40330,
       "new_hangul_codepoints": 11266,
+      "advance": 955,
       "syllable_center": [
-        499.1,
+        498.1,
         379.4
       ],
       "hangul_bbox": [
-        51,
-        -96.0,
-        969,
-        844
+        69.875,
+        -110.6453488372093,
+        945.1212121212121,
+        860.5454545454545
       ],
-      "family": "TingLuWenKai Hangul",
-      "version": "Version 1.201",
-      "copyright": "Copyright (c) 2026, 穗穗念 (QQ: 3633190269). Hangul portions: Copyright 2025-2026 LXGW (https://github.com/lxgw/LxgwWenkaiKR); Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee). SIL Open Font License 1.1; re-centred only."
+      "family": "TingLuWenKai Revised Hangul",
+      "version": "Version 2.000",
+      "copyright": "Copyright 2026 TingLuWenKai Project. Hangul portions: Copyright 2025-2026 LXGW (https://github.com/lxgw/LxgwWenkaiKR); Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee). SIL Open Font License 1.1; transformed and re-centred. See name ID 13 for the license and name ID 14 for the license URL."
     }
   },
   "checks": [
@@ -55,17 +57,7 @@
       "detail": ""
     },
     {
-      "check": "Regular 原 hinting 指令一致",
-      "pass": true,
-      "detail": ""
-    },
-    {
       "check": "Regular hhea 表编译逐字节一致",
-      "pass": true,
-      "detail": ""
-    },
-    {
-      "check": "Regular OS/2 表编译逐字节一致",
       "pass": true,
       "detail": ""
     },
@@ -75,14 +67,44 @@
       "detail": ""
     },
     {
+      "check": "Regular GPOS 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular STAT 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular DSIG 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "check": "Regular gasp 表编译逐字节一致",
       "pass": true,
       "detail": ""
     },
     {
-      "check": "Regular head 表除校验和外逐字段一致",
+      "check": "Regular VORG 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular OS/2 panose 逐字段一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular OS/2 除覆盖位与平均宽度外逐字段一致",
       "pass": true,
       "detail": []
+    },
+    {
+      "check": "Regular OS/2 覆盖位随新增区段重算",
+      "pass": true,
+      "detail": ""
     },
     {
       "check": "Regular 新增韩文码位数",
@@ -90,32 +112,37 @@
       "detail": 11266
     },
     {
-      "check": "Regular 新增韩文步进全为 1000",
+      "check": "Regular 新增韩文步进全为 955",
       "pass": true,
       "detail": ""
     },
     {
-      "check": "Regular 韩文轮廓与源逐点一致（仅平移）",
+      "check": "Regular 韩文轮廓与源逐点一致（同款变换+平移）",
       "pass": true,
       "detail": 0
     },
     {
-      "check": "Regular 音节字面中心对齐 (499,379)",
+      "check": "Regular 音节字面中心对齐 (498,379)",
       "pass": true,
       "detail": [
-        499.1,
+        498.0,
         379.4
       ]
     },
     {
-      "check": "Regular 韩文 bbox 未越出基底全局边界",
+      "check": "Regular 韩文 bbox 未越出全局边界",
       "pass": true,
       "detail": [
-        46,
-        -101.0,
-        974,
-        849.0
+        64.875,
+        -116.64204545454545,
+        950.1111111111111,
+        864.5454545454545
       ]
+    },
+    {
+      "check": "Regular 竖排度量含新增字形",
+      "pass": true,
+      "detail": ""
     },
     {
       "check": "Light 原 cmap 指向逐码位一致",
@@ -133,17 +160,7 @@
       "detail": ""
     },
     {
-      "check": "Light 原 hinting 指令一致",
-      "pass": true,
-      "detail": ""
-    },
-    {
       "check": "Light hhea 表编译逐字节一致",
-      "pass": true,
-      "detail": ""
-    },
-    {
-      "check": "Light OS/2 表编译逐字节一致",
       "pass": true,
       "detail": ""
     },
@@ -153,14 +170,44 @@
       "detail": ""
     },
     {
+      "check": "Light GPOS 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light STAT 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light DSIG 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "check": "Light gasp 表编译逐字节一致",
       "pass": true,
       "detail": ""
     },
     {
-      "check": "Light head 表除校验和外逐字段一致",
+      "check": "Light VORG 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light OS/2 panose 逐字段一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light OS/2 除覆盖位与平均宽度外逐字段一致",
       "pass": true,
       "detail": []
+    },
+    {
+      "check": "Light OS/2 覆盖位随新增区段重算",
+      "pass": true,
+      "detail": ""
     },
     {
       "check": "Light 新增韩文码位数",
@@ -168,32 +215,37 @@
       "detail": 11266
     },
     {
-      "check": "Light 新增韩文步进全为 1000",
+      "check": "Light 新增韩文步进全为 955",
       "pass": true,
       "detail": ""
     },
     {
-      "check": "Light 韩文轮廓与源逐点一致（仅平移）",
+      "check": "Light 韩文轮廓与源逐点一致（同款变换+平移）",
       "pass": true,
       "detail": 0
     },
     {
-      "check": "Light 音节字面中心对齐 (499,379)",
+      "check": "Light 音节字面中心对齐 (498,379)",
       "pass": true,
       "detail": [
-        499.1,
+        498.1,
         379.4
       ]
     },
     {
-      "check": "Light 韩文 bbox 未越出基底全局边界",
+      "check": "Light 韩文 bbox 未越出全局边界",
       "pass": true,
       "detail": [
-        51,
-        -96.0,
-        969,
-        844
+        69.875,
+        -110.6453488372093,
+        945.1212121212121,
+        860.5454545454545
       ]
+    },
+    {
+      "check": "Light 竖排度量含新增字形",
+      "pass": true,
+      "detail": ""
     }
   ]
 }

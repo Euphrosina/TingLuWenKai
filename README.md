@@ -1,6 +1,6 @@
 # 汀鹭文楷 · TingLuWenKai
 
-[![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.md#技术规格) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![Hangul 11,266](https://img.shields.io/badge/Hangul-11%2C266-2f6f4f?style=flat-square)](./HANGUL-BRANCH.md) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.md#两枚字体的分工) [![UPM 1000](https://img.shields.io/badge/UPM-1000-6b6b6b?style=flat-square)](./README.md#技术规格) [![GitHub stars](https://img.shields.io/github/stars/Euphrosina/TingLuWenKai?style=flat-square)](https://github.com/Euphrosina/TingLuWenKai/stargazers)
+[![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.md#技术规格) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![Hangul 11,266](https://img.shields.io/badge/Hangul-11%2C266-2f6f4f?style=flat-square)](./HANGUL-BRANCH.md) [![revised 2.000](https://img.shields.io/badge/revised-2.000-2f6f4f?style=flat-square)](./REVISED.md) [![40,329 codepoints](https://img.shields.io/badge/Hangul%20ed.-40%2C329-3b6ea5?style=flat-square)](./REVISED-HANGUL.md) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.md#两枚字体的分工) [![UPM 1000](https://img.shields.io/badge/UPM-1000-6b6b6b?style=flat-square)](./README.md#技术规格) [![GitHub stars](https://img.shields.io/github/stars/Euphrosina/TingLuWenKai?style=flat-square)](https://github.com/Euphrosina/TingLuWenKai/stargazers)
 
 ![题词头图：宣纸底，左侧「汀鹭文楷」与「鱼翻藻鉴，鹭点烟汀」，右侧竖排八字题词，朱砂落款印](./assets/汀鹭文楷-题词头图.png)
 
@@ -108,6 +108,18 @@ Linux：放进 `~/.local/share/fonts/`，再跑一次 `fc-cache -fv`。
 ![改前改后](./specimens/specimen-hangul-compare.png)
 
 上游谚文是硬笔等线手写体，笔画粗细比楷体汉字均匀，气质同路但汉字的提按顿挫不会复制到谚文上；没有 Jamo 组合用的 GSUB 规则，靠预组合音节显示韩文。扩展 B 与 Hangul 之外的文字仍未补。完整说明在 [README-HANGUL.md](./README-HANGUL.md)，技术细节与验收数字在 [HANGUL-BRANCH.md](./HANGUL-BRANCH.md)，来源与许可台账在 [HANGUL-NOTICES.md](./HANGUL-NOTICES.md)。
+
+## 修复版与修复韩文版
+
+另有两枚修复版 `TingLuWenKai-Revised-Regular.ttf` / `TingLuWenKai-Revised-Light.ttf`（各附 WOFF2），内部版本 2.000。补齐了元数据、字重、cmap 通道、竖排度量与 GPOS 字偶距，剥离失效的 hinting 指令；姿态上中宫收紧、横画上斜、轻微右倾、字面收窄，全角步进由 1000 变成 955。原两枚仍然照旧。
+
+![前后 · 姿态与字面](./specimens/specimen-revised-compare.png)
+
+在此之上，两枚 `TingLuWenKai-Revised-Hangul-Regular.ttf` / `TingLuWenKai-Revised-Hangul-Light.ttf` 补入 11,266 个韩文码位（11,172 枚预组合音节 + 94 枚兼容 Jamo），谚文取自 LXGW WenKai KR，施加与修复版同款姿态变换，字面中心同落 (498, 379)，步进统一 955。两枚都由 29,063 码位变成 40,329 码位，38 项验收全通过。
+
+![前后 · 한글 进门](./specimens/specimen-hangul-before-after.png)
+
+完整说明见 [修复版说明](./REVISED.md) 与 [修复韩文版说明](./REVISED-HANGUL.md)，来源与许可台账随 [`OFL-REVISED.txt`](./OFL-REVISED.txt) 附带。
 
 ## 第一次使用
 

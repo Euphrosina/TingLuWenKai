@@ -1,0 +1,30 @@
+{
+  "images": {
+    "specimen-revised-compare.png": [
+      2000,
+      3120
+    ],
+    "specimen-hangul-before-after.png": [
+      2000,
+      3120
+    ]
+  },
+  "safe_edges": {
+    "specimen-revised-compare.png": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "specimen-hangul-before-after.png": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "fonts": [
+    "TingLuWenKai-Revised-Hangul-Regular.ttf",
+    "TingLuWenKai-Revised-Hangul-Light.ttf"
+  ]
+}
