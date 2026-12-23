@@ -16,21 +16,22 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 字形谱系 | Noto Sans CJK / Source Han Sans 一系的 Hangul 音节、Jamo 与兼容字母，Copyright 2014–2022 Adobe，SIL OFL 1.1 |
-| 集成形态 | 一套以 OFL 1.1 发布的等宽补丁字体（UPM 2000、全角格 2440），由上游项目统一集成 |
-| 圆头处理 | 在该补丁字体的 `glyf` 二次轮廓上做几何圆化：平切端面换半圆帽、近直角磨圆；字腔、部件位置与笔画骨架照源保留 |
-| 数量 | 11,623 个码位、11,622 副轮廓；预组合音节 11,172，Jamo 与扩展 451 |
-| 本次改动 | 逐码位等比缩放 0.47、平移 (-76, 15)，在 1000 全角格内居中；步进统一 1000，未重绘、未增删笔画 |
+| 来源 | LXGW WenKai KR（霞鹜文楷韩文版）v0.902，`fonts/TTF/LXGWWenKaiKR-Regular.ttf` 与 `LXGWWenKaiKR-Light.ttf` |
+| 字形谱系 | 基于 Fontworks Klee One 衍生，Copyright 2025-2026 LXGW；Copyright 2020 The Klee Project Authors |
+| 许可 | SIL OFL 1.1，保留字名「霞鹜」「LXGW」不用于衍生字体名 |
+| 数量 | 11,266 个码位、11,266 副轮廓；预组合音节 11,172，兼容 Jamo 94 |
+| 本次改动 | 不缩放、不重绘，只按字面中心平移（音节 (19, 26)，兼容 Jamo (-4, 34)），步进统一 1000；清掉源 hinting 指令 |
 
-各图标集与字形集的原始版权归各自权利人所有，随上游 OFL 字体分发；许可全文与 Adobe 版权行见 `OFL-HANGUL.txt` 首部。
+上游版权行写进两枚新字体 `name` 表 copyright 与 `OFL-HANGUL.txt` 首部；许可全文随包附带。
 
 ## 3. OFL 1.1 合规要点
 
 - 字体软件整体以 OFL 1.1 发布，不夹带其他许可的字体文件
 - 分发时附 `OFL-HANGUL.txt` 全文与上游版权行
 - 不得单独出售字体本身；样张图片属于「用字体创建的文档」，不受字体许可约束
+- 衍生字体名不使用上游保留字名；`TingLuWenKai Hangul` 为独立家族名
 - `name` 表保留 license 描述与许可 URL 字段，指向 OFL
 
 ## 4. 考据数字
 
-构建与验收的全部数字（40,716 码位、40,685 字形、11,623 个韩文码位、0.47 倍率、9% 安全区等）均可在 [`HANGUL-BRANCH.md`](./HANGUL-BRANCH.md)、`specimens/样张自检.json` 与 `scripts/build_tinglu_hangul.py` 里查回。
+构建与验收的全部数字（40,359 码位、40,329 字形、11,266 个韩文码位、平移量、9% 安全区、28 项验收）均可在 [`HANGUL-BRANCH.md`](./HANGUL-BRANCH.md)、`specimens/样张自检.json`、`specimens/验收台账.json` 与 `scripts/build_tinglu_hangul.py` 里查回。

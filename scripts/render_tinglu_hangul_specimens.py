@@ -95,8 +95,8 @@ def main_specimen():
     im = paper(W, H, seed=31); d = ImageDraw.Draw(im)
     L, Rt = W * 0.09, W * 0.895
     y = head(d, W, '汀鹭文楷 · 韩文',
-             '汉字与 한글 同坐一列，圆头配圆头，谁也不换笔。',
-             'v1.200  ·  SIL OFL 1.1  ·  UPM 1000 / 全角步进 1000  ·  40,716 码位 / 40,685 字形  ·  新增 11,623 个韩文码位', 31)
+             '汉字与 한글 同坐一列，硬笔楷书，同一支笔。',
+             'v1.2.1  ·  SIL OFL 1.1  ·  UPM 1000 / 全角步进 1000  ·  40,359 码位 / 40,329 字形  ·  新增 11,266 个韩文码位', 31)
 
     # 1 中韩混排 + 格线
     y = section(d, W, y, '一 · 中韩混排  /  mixed line', 330)
@@ -136,7 +136,7 @@ def main_specimen():
     for i, ch in enumerate(JAMO_VOWEL):
         d.text((px(L + 22 + i * 37), px(y + 162)), ch, font=fo(REG, 36),
                fill=rgb(INK), anchor='lt')
-    d.text((px(L + 22), px(y + 226)), '兼容 Jamo 与扩展 Jamo 一并补齐，共 11,623 个韩文码位',
+    d.text((px(L + 22), px(y + 226)), '94 枚兼容 Jamo 一并补齐，共 11,266 个韩文码位',
            font=fo(REG, 14), fill=rgb(NOTE), anchor='lt')
     y += 320
 
@@ -159,11 +159,11 @@ def main_specimen():
     y += 420
 
     # 5 细节特写
-    y = section(d, W, y, '五 · 细节特写  /  rounded terminals', 330)
+    y = section(d, W, y, '五 · 细节特写  /  brush-pen terminals', 330)
     d.text((px(L + 22), px(y)), '한', font=fo(REG, 220), fill=rgb(INK), anchor='lt')
     d.text((px(L + 300), px(y)), '글', font=fo(REG, 220), fill=rgb(INK), anchor='lt')
     d.text((px(L + 560), px(y)), '鹭', font=fo(REG, 220), fill=rgb(INK), anchor='lt')
-    for x, label in ((L + 22, '半圆帽收笔'), (L + 300, '直角磨圆'), (L + 560, '楷体圆润收笔')):
+    for x, label in ((L + 22, '硬笔起收'), (L + 300, '转折顿笔'), (L + 560, '楷体收笔')):
         d.rectangle((px(x), px(y + 250), px(x + 18), px(y + 268)), outline=rgb(CINNABAR), width=px(2))
         d.text((px(x + 28), px(y + 252)), label, font=fo(REG, 15), fill=rgb(CINNABAR), anchor='lt')
     y += 350
@@ -177,7 +177,7 @@ def main_specimen():
                font=fo(f, 34), fill=rgb(INK), anchor='lt')
     y += 240
     seal(d, Rt - 40, y - 70, 30)
-    foot(d, W, y + 4, 'TingLuWenKai Hangul  ·  SIL OFL 1.1  ·  韩文轮廓经几何圆化后按 0.47 等比缩放，在 1000 格内居中')
+    foot(d, W, y + 4, 'TingLuWenKai Hangul  ·  SIL OFL 1.1  ·  韩文取自 LXGW WenKai KR，UPM 与步进同为 1000，只按字面中心平移，不缩放')
     p = OUT / 'specimen-hangul-main.png'
     im.save(p)
     return p
@@ -189,9 +189,9 @@ def jamo_specimen():
     L, Rt = W * 0.09, W * 0.895
     y = head(d, W, '谚文与音节',
              '从 ㄱ 到 ㅎ，从 가 到 힣，一枚一枚站进同一套度量。',
-             'v1.200  ·  11,172 音节 + 451 字母与扩展  ·  全角步进 1000  ·  vert / vrt2 保留', 53)
+             'v1.2.1  ·  11,172 音节 + 94 兼容 Jamo  ·  全角步进 1000  ·  vert / vrt2 保留', 53)
 
-    y = section(d, W, y, '一 · 兼容 Jamo 逐码位台账  /  U+3131–3163', 470)
+    y = section(d, W, y, '一 · 兼容 Jamo 逐码位台账  /  U+3131–3163（94 枚中的 51 枚）', 470)
     for start, end, label, off in ((0x3131, 0x314F, '初声与复合 30', 0),
                                    (0x314F, 0x3164, '元音 21', 280)):
         yy = y + off
@@ -226,7 +226,7 @@ def jamo_specimen():
         d.text((px(L + 22), px(y + i * 82)), line, font=fo(REG, 34 if i < 2 else 28),
                fill=rgb(INK), anchor='lt')
     y += 320
-    foot(d, W, y, '字腔、部件位置与笔画骨架照源保留，只把平切端面换成半圆帽、把硬直角磨圆')
+    foot(d, W, y, '字腔、部件位置与笔画骨架照源保留，只把字面中心对齐到汀鹭汉字')
     p = OUT / 'specimen-hangul-jamo.png'
     im.save(p)
     return p
@@ -238,11 +238,11 @@ def compare_specimen():
     L, Rt = W * 0.09, W * 0.895
     y = head(d, W, '改前 / 改后',
              '同一行字，多的正是那一整段 한글。',
-             'v1.200  ·  原两枚 TTF 一字未动  ·  新增两枚韩文补全版  ·  SIL OFL 1.1', 71)
+             'v1.2.1  ·  原两枚 TTF 一字未动  ·  新增两枚韩文补全版  ·  SIL OFL 1.1', 71)
 
     y = section(d, W, y, '一 · 覆盖对照  /  coverage', 330)
     rows = [('原版 TingLuWenKai', '29,093 码位 / 29,063 字形', '韩文音节与字母不在字符集内'),
-            ('韩文补全版', '40,716 码位 / 40,685 字形', '补入 11,623 个韩文码位、11,622 副轮廓')]
+            ('韩文补全版', '40,359 码位 / 40,329 字形', '补入 11,266 个韩文码位、11,266 副轮廓')]
     for i, (name, num, note) in enumerate(rows):
         yy = y + i * 140
         d.text((px(L + 22), px(yy)), name, font=fo(REG, 26), fill=rgb(INK), anchor='lt')

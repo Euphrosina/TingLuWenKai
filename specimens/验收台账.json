@@ -1,0 +1,199 @@
+{
+  "version": "1.2.1",
+  "fonts": {
+    "Regular": {
+      "codepoints": 40359,
+      "glyphs": 40329,
+      "new_hangul_codepoints": 11266,
+      "syllable_center": [
+        499.1,
+        379.4
+      ],
+      "hangul_bbox": [
+        46,
+        -101.0,
+        974,
+        849.0
+      ],
+      "family": "TingLuWenKai Hangul",
+      "version": "Version 1.201",
+      "copyright": "Copyright (c) 2026, 穗穗念 (QQ: 3633190269). Hangul portions: Copyright 2025-2026 LXGW (https://github.com/lxgw/LxgwWenkaiKR); Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee). SIL Open Font License 1.1; re-centred only."
+    },
+    "Light": {
+      "codepoints": 40359,
+      "glyphs": 40329,
+      "new_hangul_codepoints": 11266,
+      "syllable_center": [
+        499.1,
+        379.4
+      ],
+      "hangul_bbox": [
+        51,
+        -96.0,
+        969,
+        844
+      ],
+      "family": "TingLuWenKai Hangul",
+      "version": "Version 1.201",
+      "copyright": "Copyright (c) 2026, 穗穗念 (QQ: 3633190269). Hangul portions: Copyright 2025-2026 LXGW (https://github.com/lxgw/LxgwWenkaiKR); Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee). SIL Open Font License 1.1; re-centred only."
+    }
+  },
+  "checks": [
+    {
+      "check": "Regular 原 cmap 指向逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular 原字形轮廓逐点一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular 原步进逐字形一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular 原 hinting 指令一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular hhea 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular OS/2 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular gasp 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular head 表除校验和外逐字段一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "Regular 新增韩文码位数",
+      "pass": true,
+      "detail": 11266
+    },
+    {
+      "check": "Regular 新增韩文步进全为 1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Regular 韩文轮廓与源逐点一致（仅平移）",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "Regular 音节字面中心对齐 (499,379)",
+      "pass": true,
+      "detail": [
+        499.1,
+        379.4
+      ]
+    },
+    {
+      "check": "Regular 韩文 bbox 未越出基底全局边界",
+      "pass": true,
+      "detail": [
+        46,
+        -101.0,
+        974,
+        849.0
+      ]
+    },
+    {
+      "check": "Light 原 cmap 指向逐码位一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light 原字形轮廓逐点一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light 原步进逐字形一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light 原 hinting 指令一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light hhea 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light OS/2 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light GSUB 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light gasp 表编译逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light head 表除校验和外逐字段一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "Light 新增韩文码位数",
+      "pass": true,
+      "detail": 11266
+    },
+    {
+      "check": "Light 新增韩文步进全为 1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Light 韩文轮廓与源逐点一致（仅平移）",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "Light 音节字面中心对齐 (499,379)",
+      "pass": true,
+      "detail": [
+        499.1,
+        379.4
+      ]
+    },
+    {
+      "check": "Light 韩文 bbox 未越出基底全局边界",
+      "pass": true,
+      "detail": [
+        51,
+        -96.0,
+        969,
+        844
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 Copyright (c) 2026, 穗穗念 (QQ: 3633190269).
-Hangul glyphs: Noto Sans CJK / Source Han Sans (c) 2014-2022 Adobe, SIL OFL 1.1;
-geometrically rounded and scaled.
+Hangul portions: Copyright 2025-2026 LXGW (https://github.com/lxgw/LxgwWenkaiKR);
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee).
+SIL Open Font License 1.1; re-centred only.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
